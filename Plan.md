@@ -15,6 +15,8 @@ In priority order (until I decide to use trello/jira/etc)
    1. build 'today' service
       1. hit weatherunderground
          * caching (to prevent spending $$$)
+            * in memory
+            * determine how long forecast is valid for
          * factor in 
             * afternoon weather
             * wind
