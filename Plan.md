@@ -17,10 +17,10 @@ In priority order (until I decide to use trello/jira/etc)
          * caching (to prevent spending $$$)
          * factor in 
             * afternoon weather
-         * wind
-         * temp
-         * rain
-         * sundown
+            * wind
+            * temp
+            * rain
+            * 5:30 - sundown
       1. hit google calendar
          * look for conflicts (yay/nay)
          * then list conflicts?
