@@ -6,9 +6,15 @@ In priority order (until I decide to use trello/jira/etc)
       * use techlunch.us?
       * minimal AMI, just support docker
    1. have manual way to build docker image to 'deploy' to aws 'server'
+   1. have sonarqube instance running
+      * configure to match day job?
+      * running gradle locally to feed it
+      * hosted on the same aws server as the app?
    1. (this is minimal needed to start coding)
-   1. automate deploy
-   1. automate sonarqube analysis
+   1. concourse/drone?
+      * automate deploy
+      * automate sonarqube analysis
+      * hosted on the same aws server as the app?
 2. code
    1. build demo rest service which returns static reply for demo service
    1. build initial amazon skill 'demo' which hits static reply service
