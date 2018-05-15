@@ -15,7 +15,8 @@ In priority order (until I decide to use trello/jira/etc)
    1. build 'today' service
       1. hit weatherunderground
          * caching (to prevent spending $$$)
-         * factor in afternoon weather
+         * factor in 
+            * afternoon weather
          * wind
          * temp
          * rain
