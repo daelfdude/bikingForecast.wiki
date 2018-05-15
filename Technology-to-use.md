@@ -5,6 +5,9 @@
     * sonarqube
     * potentially a private git repo
   * on aws
+* eclipse
+* Gradle
+* Junit 5
 * Docker
 * JDK 9 or 10
 * embedded server
