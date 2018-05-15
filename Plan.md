@@ -14,6 +14,7 @@ In priority order (until I decide to use trello/jira/etc)
    1. build initial amazon skill 'demo' which hits static reply service
    1. build 'today' service
       1. hit weatherunderground
+         * initially (forever?) assume my zipcode
          * caching (to prevent spending $$$)
             * in memory
             * determine how long forecast is valid for
@@ -24,6 +25,8 @@ In priority order (until I decide to use trello/jira/etc)
             * rain
             * 5:30 - sundown
       1. hit google calendar
+         * oauth?
+         * initially (forever?) assume my calendar
          * look for conflicts (yay/nay)
          * then list conflicts?
       1. build 'tomorrow' service
