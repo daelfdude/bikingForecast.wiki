@@ -1,0 +1,25 @@
+In priority order (until I decide to use trello/jira/etc)
+
+1. infrastructure
+  1. X create github project
+  1. have aws 'server' to deploy to
+    * use techlunch.us?
+    * minimal AMI, just support docker
+  1. have way to build docker image to 'deploy' to aws 'server'
+2. code
+  1. build demo rest service which returns static reply for demo service
+  1. build initial amazon skill 'demo' which hits static reply service
+  1. build 'today' service
+    1. hit weatherunderground
+      * caching (to prevent spending $$$)
+      * factor in afternoon weather
+        * wind
+        * temp
+        * rain
+        * sundown
+    1. hit google calendar
+        * look for conflicts (yay/nay)
+        * then list conflicts?
+  1. build 'tomorrow' service
+  1. build 'day of week' service
+  1. build 'full week' service
