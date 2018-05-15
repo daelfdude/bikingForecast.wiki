@@ -2,7 +2,7 @@ Github
 Docker
 JDK 9 or 10
 * embedded server
-** jetty
+* * jetty
 * embedded tomcat
 * gretty
 * spring boot?
