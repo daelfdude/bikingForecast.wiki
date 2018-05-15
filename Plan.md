@@ -1,7 +1,7 @@
 In priority order (until I decide to use trello/jira/etc)
 
 1. infrastructure
-   1. X create github project
+   1. **create github project**
    1. have aws 'server' to deploy to
       * use techlunch.us?
       * minimal AMI, just support docker
