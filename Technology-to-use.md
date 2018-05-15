@@ -17,3 +17,5 @@
   * spark
   * spring boot?
   * resteasy
+* weather underground?
+* google calendar
