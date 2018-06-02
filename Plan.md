@@ -1,7 +1,7 @@
 In priority order (until I decide to use trello/jira/etc)
 
 1. infrastructure
-   1. create github project 
+   1. **create github project** 
    1. have aws infrastructure to deploy to
       * use techlunch.us?
       * type
@@ -10,7 +10,7 @@ In priority order (until I decide to use trello/jira/etc)
          * vpc
          * alb?
          * gateway?
-   1. spring boot + tomcat = embeddable war file
+   1. ssh/scp to it
    1. have sonarqube instance running
       * configure to match day job?
       * running gradle locally to feed it
@@ -21,6 +21,7 @@ In priority order (until I decide to use trello/jira/etc)
       * automate sonarqube analysis
       * hosted on the same aws server as the app?
 2. code
+   1. spring boot + tomcat = embeddable war file?
    1. build demo rest service which returns static reply for demo service
    1. build initial amazon skill 'demo' which hits static reply service
    1. build 'today' service
