@@ -1,22 +1,16 @@
 In priority order (until I decide to use trello/jira/etc)
 
 1. infrastructure
-   1. **create github project**
+   1. create github project 
    1. have aws infrastructure to deploy to
       * use techlunch.us?
       * type
          * EC2: t2.micro $59/year
             * minimal AMI, just support docker
-         * ECS: deploy docker container to EC2
-            * https://aws.amazon.com/getting-started/tutorials/deploy-docker-containers/
-            * fargate is expensive > $400 / year if running constantly
-            * an example of scripting the AWS/ECS stuff via terraform
-               * https://www.slideshare.net/brikis98/an-intro-to-docker-terraform-and-amazon-ecs
-               * not fargate because it defines t2.micro on slide 73
-               * code: https://github.com/brikis98/infrastructure-as-code-talk
-               * try this, leave it run for a day and see the cost?
-                  * would be the t2.micro cost (above) + elb
-   1. have manual way to build docker image to 'deploy' to aws 'server'
+         * vpc
+         * alb?
+         * gateway?
+   1. spring boot + tomcat = embeddable war file
    1. have sonarqube instance running
       * configure to match day job?
       * running gradle locally to feed it
