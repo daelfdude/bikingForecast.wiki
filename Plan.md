@@ -8,10 +8,16 @@ In priority order (until I decide to use trello/jira/etc)
             * minimal AMI, just support java
       * eip: https://github.com/terraform-providers/terraform-provider-aws/tree/master/examples/eip
    1. ssh/scp to it
-   1. have sonarqube instance running
+   1. sonarcloud.io
       * configure to match day job?
-      * running gradle locally to feed it
-      * hosted on the same aws server as the app?
+      * https://sonarcloud.io/projects
+      * `plugins {
+           id "org.sonarqube" version "2.6"
+         }`
+      * `./gradlew sonarqube \
+         -Dsonar.organization=daelfdude-github \
+         -Dsonar.host.url=https://sonarcloud.io \
+         -Dsonar.login=< get from creds>`
    1. (this is minimal needed to start coding)
    1. concourse/drone?
       * automate deploy
