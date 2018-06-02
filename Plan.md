@@ -5,9 +5,10 @@ In priority order (until I decide to use trello/jira/etc)
    1. have aws infrastructure to deploy to
       * use techlunch.us?
       * type: EC2: t2.micro $59/year
-            * minimal AMI, just support java
+            * CentOS AMI:    ami-7152330e    CentOS Atomic Host 7 x86_64 HVM EBS ENA 1804_01
       * eip: https://github.com/terraform-providers/terraform-provider-aws/tree/master/examples/eip
    1. ssh/scp to it
+   1. install jdk10 - https://tecadmin.net/install-java-non-lts-on-centos/
    1. sonarcloud.io
       * configure to match day job?
       * https://sonarcloud.io/projects
@@ -21,6 +22,7 @@ In priority order (until I decide to use trello/jira/etc)
       * automate sonarqube analysis
       * hosted on the same aws server as the app?
 2. code
+   1. use jdk10
    1. spring boot + tomcat = embeddable war file?
    1. build demo rest service which returns static reply for demo service
    1. build initial amazon skill 'demo' which hits static reply service
