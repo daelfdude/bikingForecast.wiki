@@ -14,10 +14,7 @@ In priority order (until I decide to use trello/jira/etc)
       * `plugins {
            id "org.sonarqube" version "2.6"
          }`
-      * `./gradlew sonarqube \
-         -Dsonar.organization=daelfdude-github \
-         -Dsonar.host.url=https://sonarcloud.io \
-         -Dsonar.login=< get from creds>`
+      * `./gradlew sonarqube -Dsonar.organization=daelfdude-github -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=< get from creds>`
    1. (this is minimal needed to start coding)
    1. concourse/drone?
       * automate deploy
