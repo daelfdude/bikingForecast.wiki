@@ -4,12 +4,9 @@ In priority order (until I decide to use trello/jira/etc)
    1. **create github project** 
    1. have aws infrastructure to deploy to
       * use techlunch.us?
-      * type
-         * EC2: t2.micro $59/year
-            * minimal AMI, just support docker
-         * vpc
-         * alb?
-         * gateway?
+      * type: EC2: t2.micro $59/year
+            * minimal AMI, just support java
+      * eip: https://github.com/terraform-providers/terraform-provider-aws/tree/master/examples/eip
    1. ssh/scp to it
    1. have sonarqube instance running
       * configure to match day job?
