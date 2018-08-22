@@ -6,6 +6,7 @@
 * Snarl => https://snarl.fullphat.net/content/download/
 * JDK
   * starting with v 10
+  * ubuntu => https://thishosting.rocks/install-java-ubuntu/
 * Gradle
   * starting with v 4.9
 * Gitkraken
