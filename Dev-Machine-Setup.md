@@ -1,3 +1,4 @@
+* Docker for windows
 * Ubuntu in WSL
   * starting with v 16.04.5 LTS
   * docker => https://docs.docker.com/install/linux/docker-ce/ubuntu/#set-up-the-repository
