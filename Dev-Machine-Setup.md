@@ -8,7 +8,7 @@
   * starting with v 10
   * ubuntu => https://thishosting.rocks/install-java-ubuntu/ and/or https://www.linuxuprising.com/2018/04/install-oracle-java-10-in-ubuntu-or.html
 * Gradle
-  * starting with v 4.9
+  * starting with v 4.10
 * Gitkraken
 * Eclipse Photon
 * Chrome
