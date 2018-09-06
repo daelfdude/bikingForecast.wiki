@@ -1,4 +1,5 @@
 * Github
+* Ubuntu 18.04
 * Terraform
   * to spin up aws resources
     * jenkins/concourse/drone-io
