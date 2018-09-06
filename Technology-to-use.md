@@ -14,10 +14,12 @@
   * embedded tomcat
   * gretty
   * spring boot?
+  * micronaut?
 * rest framework
   * jersey
   * spark
   * spring boot?
   * resteasy
+  * micronaut
 * weather underground?
 * google calendar
