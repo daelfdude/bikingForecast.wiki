@@ -1,10 +1,9 @@
 * Github
-* Vagrant?
-  * to spin up
+* Terraform
+  * to spin up aws resources
     * jenkins/concourse/drone-io
     * sonarqube
     * potentially a private git repo
-  * on aws
 * eclipse
 * Gradle
 * Junit 5
