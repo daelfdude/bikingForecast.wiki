@@ -4,11 +4,23 @@ In priority order (until I decide to use trello/jira/etc)
    1. **create github project** 
    1. have aws infrastructure to deploy to
       * use techlunch.us?
-      * type: EC2: t2.micro $59/year
-      * CentOS AMI:    ami-7152330e    CentOS Atomic Host 7 x86_64 HVM EBS ENA 1804_01
-      * eip: https://github.com/terraform-providers/terraform-provider-aws/tree/master/examples/eip
-   1. ssh/scp to it
-   1. install jdk10 - https://tecadmin.net/install-java-non-lts-on-centos/
+      * choose initial aws price point
+        * type: EC2: t2.micro $59/year
+        * CentOS AMI:    ami-7152330e    CentOS Atomic Host 7 x86_64 HVM EBS ENA 1804_01
+      * provision via terraform/docker
+        * tf 
+          * example: https://github.com/terraform-providers/terraform-provider-aws/tree/master/examples/eip
+          * create learning example manually
+          * create real tf config
+        * docker
+          * create learning example
+            * jre (11?)
+            * shell script which invokes jre
+          * create real docker image 
+            * have build.gradle generate it?
+            * jre (11?)
+            * placeholder jar
+            * shell script which runs jar/main
    1. sonarcloud.io
       * configure to match day job?
       * https://sonarcloud.io/projects
