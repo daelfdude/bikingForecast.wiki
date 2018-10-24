@@ -3,25 +3,20 @@ In priority order (until I decide to use trello/jira/etc)
 1. infrastructure
    1. **create github project** 
    1. have aws infrastructure to deploy to
-      * use techlunch.us?
+      * **use techlunch.us?**
       * **choose initial aws price point**
-        * type: EC2: t2.micro $59/year
-        * CentOS AMI:    ami-7152330e    CentOS Atomic Host 7 x86_64 HVM EBS ENA 1804_01
-      * provision via terraform/docker
-        * tf 
-          * example: https://github.com/terraform-providers/terraform-provider-aws/tree/master/examples/eip
+        * **type: EC2: t2.micro $59/year**
+        * **CentOS AMI:    ami-7152330e    CentOS Atomic Host 7 x86_64 HVM EBS ENA 1804_01**
+      * prove out provisioning via terraform/docker
+        1 **tf** 
+          * **example: https://github.com/terraform-providers/terraform-provider-aws/tree/master/examples/eip**
           * **create learning example manually**
-          * create real tf config
-        * docker
+        1 **docker**
           * **create learning example**
-            * jre (11?)
-            * use gradle
-            * shell script which invokes jre
-          * create real docker image 
-            * have build.gradle generate it?
-            * jre (11?)
-            * app jar
-            * shell script which runs app
+            * **jre (11?)**
+            * **use gradle**
+            * **shell script which invokes jre**
+        1 deploy docker container housing some example micronaut jar to aws via tf 
    1. sonarcloud.io
       * configure to match day job?
       * https://sonarcloud.io/projects
@@ -29,12 +24,13 @@ In priority order (until I decide to use trello/jira/etc)
            id "org.sonarqube" version "2.6"
          }`
       * `./gradlew sonarqube -Dsonar.organization=daelfdude-github -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=< get from creds>`
-   1. (this is minimal needed to start coding)
-   1. concourse/drone?
-      * automate deploy
-      * automate sonarqube analysis
-      * hosted on the same aws server as the app?
-2. code
+   1. stub out java project
+      * stub java code
+      * configure sq
+   1. flesh out the tf/docker provisioning 
+      * create real tf config
+      * create real docker image including app jar/war
+1. code
    1. use jdk10
    1. spring boot + tomcat = embeddable war file?
    1. deploy minimalist embedded war file to aws and ensure all is well
