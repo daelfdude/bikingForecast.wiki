@@ -8,11 +8,9 @@ In priority order (until I decide to use trello/jira/etc)
         * **type: EC2: t2.micro $59/year**
         * **CentOS AMI:    ami-7152330e    CentOS Atomic Host 7 x86_64 HVM EBS ENA 1804_01**
       * prove out provisioning via terraform/docker
-        1 **tf** 
-          * **example: https://github.com/terraform-providers/terraform-provider-aws/tree/master/examples/eip**
-          * **create learning example manually**
-        1 **docker**
-          * **create learning example**
+        1 **create learning tf example**
+            * **example: https://github.com/terraform-providers/terraform-provider-aws/tree/master/examples/eip**
+        1 **create learning docker example**
             * **jre (11?)**
             * **use gradle**
             * **shell script which invokes jre**
