@@ -2,12 +2,12 @@ In priority order (until I decide to use trello/jira/etc)
 
 1. infrastructure
    1. **create github project** 
-   1. have aws infrastructure to deploy to
+   1. **have aws infrastructure to deploy to**
       * **use techlunch.us?**
       * **choose initial aws price point**
         * **type: EC2: t2.micro $59/year**
         * **CentOS AMI:    ami-7152330e    CentOS Atomic Host 7 x86_64 HVM EBS ENA 1804_01**
-      * prove out provisioning via terraform/docker
+      * **prove out provisioning via terraform/docker**
         1. **create learning tf example**
             * **example: https://github.com/terraform-providers/terraform-provider-aws/tree/master/examples/eip**
         1. **create learning docker example**
