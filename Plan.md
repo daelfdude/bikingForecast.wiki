@@ -29,11 +29,12 @@ In priority order (until I decide to use trello/jira/etc)
       * create real tf config
       * create real docker image including app jar/war
 1. code
-   1. use jdk10
+   1. use jdk11
    1. spring boot + tomcat = embeddable war file?
    1. deploy minimalist embedded war file to aws and ensure all is well
    1. build demo rest service which returns static reply for demo service
    1. build initial amazon skill 'demo' which hits static reply service
+   1. How to inject secrets into app to keep them private
    1. build 'today' service
       1. hit weatherunderground
          * initially (forever?) assume my zipcode
