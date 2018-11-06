@@ -14,7 +14,7 @@ In priority order (until I decide to use trello/jira/etc)
             * **jre (11?)**
             * **use gradle**
             * **shell script which invokes jre**
-        1. deploy docker container housing some example micronaut jar to aws via tf 
+        1. **deploy docker container housing some example micronaut jar to aws via tf**
    1. sonarcloud.io
       * configure to match day job?
       * https://sonarcloud.io/projects
