@@ -15,8 +15,8 @@ In priority order (until I decide to use trello/jira/etc)
             * **use gradle**
             * **shell script which invokes jre**
         1. **deploy docker container housing some example micronaut jar to aws via tf**
-   1. sonarcloud.io
-      * configure connection to sonarcloud.io
+   1. **sonarcloud.io**
+      * **configure connection to sonarcloud.io**
    1. stub out java project
       * **stub java code**
       * **configure sq**
