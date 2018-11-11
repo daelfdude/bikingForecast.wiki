@@ -23,6 +23,10 @@ In priority order (until I decide to use trello/jira/etc)
       * **configure jacoco coverage**
       * **how to safely store sq creds?**
       * configure something to listen on a port
+        1. choose micronaut?
+        1. bring in needed dependencies
+        1. create simple rest service
+        1. build jar/war
    1. flesh out the tf/docker provisioning 
       * create real tf config
       * create real docker image including app jar/war
