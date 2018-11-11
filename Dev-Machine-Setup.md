@@ -10,6 +10,6 @@
 * Gradle
   * starting with v 4.10
 * Gitkraken
-* Eclipse Photon
+* Eclipse 09-2018
 * Chrome
 
