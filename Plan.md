@@ -20,7 +20,7 @@ In priority order (until I decide to use trello/jira/etc)
    1. stub out java project
       * **stub java code**
       * **configure sq**
-      * **configure jacoco coverage
+      * **configure jacoco coverage**
       * **how to safely store sq creds?**
       * configure something to listen on a port
    1. flesh out the tf/docker provisioning 
