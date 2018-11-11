@@ -16,15 +16,13 @@ In priority order (until I decide to use trello/jira/etc)
             * **shell script which invokes jre**
         1. **deploy docker container housing some example micronaut jar to aws via tf**
    1. sonarcloud.io
-      * configure to match day job?
-      * https://sonarcloud.io/projects
-      * `plugins {
-           id "org.sonarqube" version "2.6"
-         }`
-      * `./gradlew sonarqube -Dsonar.organization=daelfdude-github -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=< get from creds>`
+      * configure connection to sonarcloud.io
    1. stub out java project
-      * stub java code
-      * configure sq
+      * **stub java code**
+      * **configure sq**
+      * **configure jacoco coverage
+      * **how to safely store sq creds?**
+      * configure something to listen on a port
    1. flesh out the tf/docker provisioning 
       * create real tf config
       * create real docker image including app jar/war
