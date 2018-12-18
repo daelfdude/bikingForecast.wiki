@@ -17,3 +17,6 @@
   * curl -s "https://get.sdkman.io" | bash
 * micronaut-cli
   * sdk install micronaut
+* backend-server project into eclipse
+  * needs annot processing enabled
+    * manually or by running ./gradlew.bat eclipse (in cmd line using normal Win path) before importing into eclipse
