@@ -12,4 +12,8 @@
 * Gitkraken
 * Eclipse 09-2018
 * Chrome
-
+* SDKMAN
+  * sudo apt install zip
+  * curl -s "https://get.sdkman.io" | bash
+* micronaut-cli
+  * sdk install micronaut
