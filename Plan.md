@@ -37,7 +37,7 @@ In priority order (until I decide to use trello/jira/etc)
    1. build demo rest service which returns static reply for demo service
    1. build initial amazon skill 'demo' which hits static reply service
    1. How to inject secrets into app to keep them private
-   1. Do I need security between skill & Lambda?  between Lambda and micronaut app?
+   1. Do I want/need security between skill/Lambda and micronaut app?
    1. build 'today' service
       1. hit weatherunderground
          * initially (forever?) assume my zipcode
