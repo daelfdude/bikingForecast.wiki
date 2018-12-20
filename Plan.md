@@ -22,14 +22,14 @@ In priority order (until I decide to use trello/jira/etc)
       * **configure sq**
       * **configure jacoco coverage**
       * **how to safely store sq creds?**
-      * configure something to listen on a port
-        1. choose micronaut?:  https://www.e4developer.com/2018/06/02/the-rise-of-java-microframeworks/
-        1. bring in needed dependencies: https://github.com/micronaut-projects/micronaut-examples/blob/master/hello-world-java/build.gradle
-        1. create simple rest service
-        1. build jar/war
+      * **configure something to listen on a port**
+        1. **chose micronaut**
+        1. **used micronaut cli**
+        1. **create simple rest service**
+        1. **build jar/war**
    1. flesh out the tf/docker provisioning 
+      * **create real docker image including app jar/war**
       * create real tf config
-      * create real docker image including app jar/war
 1. code
    1. use jdk11
    1. spring boot + tomcat = embeddable war file?
