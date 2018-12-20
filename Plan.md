@@ -27,15 +27,15 @@ In priority order (until I decide to use trello/jira/etc)
         1. **used micronaut cli**
         1. **create simple rest service**
         1. **build jar/war**
-   1. flesh out the tf/docker provisioning 
+   1. flesh out the tf/docker provisioning for backend
       * **create real docker image including app jar/war**
       * create real tf config
+   1. stub out amazon skill
+      * how to deploy
+        * does it need separate jar?
+        * tf to deploy?
 1. code
    1. use jdk11
-   1. spring boot + tomcat = embeddable war file?
-   1. deploy minimalist embedded war file to aws and ensure all is well
-   1. build demo rest service which returns static reply for demo service
-   1. build initial amazon skill 'demo' which hits static reply service
    1. Do I want/need security between skill/Lambda and micronaut app?
    1. How to inject secrets into app to keep them private
    1. build 'today' service
