@@ -17,7 +17,7 @@ In priority order (until I decide to use trello/jira/etc)
         1. **deploy docker container housing some example micronaut jar to aws via tf**
    1. **sonarcloud.io**
       * **configure connection to sonarcloud.io** : https://sonarcloud.io/dashboard?id=daelfdude_bikingForecast
-   1. **stub out java project**
+   1. stub out java project
       * **stub java code**
       * **configure sq**
       * **configure jacoco coverage**
@@ -32,6 +32,11 @@ In priority order (until I decide to use trello/jira/etc)
         1. **add dir**
         1. **include execution**
         1. **include jacoco results in sq**
+      * setup code quality reports
+        1. OWASP reports
+        1. stale dep reports
+        1. gradle lint
+        1. deps listing
    1. flesh out the tf/docker provisioning for backend
       * **create real docker image including app jar/war**
       * create real tf config
