@@ -39,8 +39,7 @@ In priority order (until I decide to use trello/jira/etc)
       * how to deploy
         * does it need separate jar?
         * tf to deploy?
-1. code
-   1. use jdk11
+1. code items to remember
    1. Do I want/need security between skill/Lambda and micronaut app?
    1. How to inject secrets into app to keep them private
    1. build 'today' service
