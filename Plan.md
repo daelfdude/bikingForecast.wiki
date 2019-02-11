@@ -32,7 +32,7 @@ In priority order (until I decide to use trello/jira/etc)
         1. **add dir**
         1. **include execution**
         1. **include jacoco results in sq**
-      * setup code quality reports
+      * **setup code quality reports**
         1. **OWASP reports**
         1. **stale dep reports**
         1. **gradle lint**
