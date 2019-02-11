@@ -17,7 +17,7 @@ In priority order (until I decide to use trello/jira/etc)
         1. **deploy docker container housing some example micronaut jar to aws via tf**
    1. **sonarcloud.io**
       * **configure connection to sonarcloud.io** : https://sonarcloud.io/dashboard?id=daelfdude_bikingForecast
-   1. stub out java project
+   1. **stub out java project**
       * **stub java code**
       * **configure sq**
       * **configure jacoco coverage**
