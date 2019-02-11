@@ -33,10 +33,10 @@ In priority order (until I decide to use trello/jira/etc)
         1. **include execution**
         1. **include jacoco results in sq**
       * setup code quality reports
-        1. OWASP reports
-        1. stale dep reports
-        1. gradle lint
-        1. deps listing
+        1. **OWASP reports**
+        1. **stale dep reports**
+        1. **gradle lint**
+        1. **deps listing**
    1. flesh out the tf/docker provisioning for backend
       * **create real docker image including app jar/war**
       * create real tf config
